@@ -128,7 +128,7 @@ npm run deploy
 
 `vite.config.js`의 `base`가 저장소 이름(`/party-3d/`)과 일치해야 한다. 불일치하면 GitHub Pages에서 에셋 404가 난다.
 
-**배포 전 확인할 것.** 좌표가 전부 추정치인 동안은 다음 세 조건을 모두 만족해야 공개한다 — 화면 상단 고정 경고, PNG 이미지 내 경고 각인, `<meta name="robots" content="noindex">`. 세 조건은 현재 구현되어 있다. 자세한 결정 이력은 [CLAUDE.md](CLAUDE.md) 참조.
+**배포 전 확인할 것.** 2026년 12월 16일부터 공개 첫 페이지의 검색 색인을 허용한다. 화면 하단의 추정치 안내와 내보낸 PNG의 인용 주의 문구는 계속 유지한다. 공개 주소는 [party.nalm.info](https://party.nalm.info/)이며 사이트맵에는 첫 페이지만 포함한다. [이전 공개 조건](CLAUDE.md)의 검색 제외 항목은 이 결정 전까지 적용했다.
 
 ---
 
